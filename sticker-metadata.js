@@ -1,5 +1,5 @@
 const PACK_ID = 'whatsapp-sticker-bot';
-const PACK_NAME = '';
+const PACK_NAME = '🌐';
 const PACK_PUBLISHER = 'github.com/Zephyrzr/WAStickerBot';
 
 function createExifChunk() {
