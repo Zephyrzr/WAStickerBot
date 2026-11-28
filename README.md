@@ -16,7 +16,7 @@ FFmpeg dan FFprobe harus tersedia di `PATH` agar fitur sticker dapat mengolah vi
 ## Perintah
 
 - `!ping` membalas `pong`.
-- `!sticker` pada caption video, atau sebagai balasan pada video, membuat sticker suara dari awal video. Maksimal 5 detik; video tanpa audio atau bagian audio yang hening akan gagal dengan pesan error.
+- `!sticker` pada caption video, atau sebagai balasan pada video, membuat sticker suara dari awal video. Maksimal 10 detik; video tanpa audio atau bagian audio yang hening akan gagal dengan pesan error.
 
 Sticker yang dibuat menyimpan nama pack `WAStickerBot` dan publisher `https://github.com/Zephyrzr/WAStickerBot` di metadata sticker agar tampil sebagai watermark pada detail sticker WhatsApp.
 
