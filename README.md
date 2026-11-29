@@ -20,6 +20,7 @@ FFmpeg dan FFprobe harus tersedia di `PATH` agar fitur sticker dapat mengolah vi
 
 Sticker yang dibuat menyimpan nama pack `WAStickerBot` dan publisher `https://github.com/Zephyrzr/WAStickerBot` di metadata sticker agar tampil sebagai watermark pada detail sticker WhatsApp.
 
-Hanya perintah yang dikirim dari akun bot sendiri di chat pribadi akun itu yang diproses sebagai pesan dari diri sendiri; pesan dari diri sendiri di chat lain diabaikan.
+Hanya perintah yang dikirim dari akun bot sendiri di chat pribadi akun itu yang diproses sebagai pesan dari diri sendiri pesan dari diri sendiri di chat lain diabaikan.
 
-Saat instalasi, skrip postinstall menerapkan patch FPS animasi sound-sticker dari 12 menjadi 24 pada paket terpasang.
+Saat instalasi, skrip postinstall menerapkan patch FPS animasi sound-sticker dari 12 menjadi 24 pada paket terpasang. Ini adalah script yang dapat memuat bot whastapp dapat membuat stiker bersuara.
+
