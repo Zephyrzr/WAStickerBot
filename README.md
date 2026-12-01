@@ -24,3 +24,7 @@ Hanya perintah yang dikirim dari akun bot sendiri di chat pribadi akun itu yang 
 
 Saat instalasi, skrip postinstall menerapkan patch FPS animasi sound-sticker dari 12 menjadi 24 pada paket terpasang. Ini adalah script yang dapat memuat bot whastapp dapat membuat stiker bersuara.
 
+<<<<<<< HEAD
+=======
+Saat instalasi, skrip postinstall menerapkan patch agar animasi sound-sticker dapat mencapai maksimal 60 FPS pada paket terpasang. FPS dapat diturunkan otomatis jika diperlukan agar ukuran sticker tetap di bawah batas WhatsApp.
+>>>>>>> d285c5c (Patch FPS)
