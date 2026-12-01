@@ -22,9 +22,6 @@ Sticker yang dibuat menyimpan nama pack `WAStickerBot` dan publisher `https://gi
 
 Hanya perintah yang dikirim dari akun bot sendiri di chat pribadi akun itu yang diproses sebagai pesan dari diri sendiri pesan dari diri sendiri di chat lain diabaikan.
 
-Saat instalasi, skrip postinstall menerapkan patch FPS animasi sound-sticker dari 12 menjadi 24 pada paket terpasang. Ini adalah script yang dapat memuat bot whastapp dapat membuat stiker bersuara.
+Saat instalasi, skrip postinstall menerapkan patch agar animasi sound-sticker dapat mencapai maksimal 60 FPS pada paket terpasang. Jika hasil melebihi 500 KiB, kualitas dicoba diturunkan sebelum FPS dikurangi bertahap. FPS keluaran tetap dibatasi frame rate video sumber; frame duplikat tidak menambah detail gerakan, dan pemutaran akhir bergantung pada WhatsApp.
 
-<<<<<<< HEAD
-=======
-Saat instalasi, skrip postinstall menerapkan patch agar animasi sound-sticker dapat mencapai maksimal 60 FPS pada paket terpasang. FPS dapat diturunkan otomatis jika diperlukan agar ukuran sticker tetap di bawah batas WhatsApp.
->>>>>>> d285c5c (Patch FPS)
+Skrip ini menjalankan bot WhatsApp yang dapat membuat stiker bersuara.
